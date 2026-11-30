@@ -2,4 +2,4 @@
 
 ## Power simulations
 
-LTspice power simulation files are stored in [`power-sims/`](power-sims/).
+LTspice simulations for the power distribution board's boost and buck converters are stored in [`power-sims/`](power-sims/).
